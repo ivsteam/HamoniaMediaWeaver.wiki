@@ -1,4 +1,3 @@
 
-***
-## 1. 저장소
+## Source repository
 https://github.com/ivsteam/HamoniaMediaWeaver/
