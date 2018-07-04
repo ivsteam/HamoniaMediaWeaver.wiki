@@ -3,6 +3,25 @@
 2) 개설자는 방 주소를 대화하고 싶은 다른 참여자와 공유하세요.
 3) 참여자는 방 개설자에게 전달받은 주소를 웹브라우저로 붙여넣기 합니다.
 
+## _프로그램 실행방법_
+```bash
+ - git clone https://github.com/ivsteam/HamoniaMediaWeaver.git
+ - cd HamoniaMediaWeaver-master
+ - npm install 
+ - node server.js
+ - https://localhost
+```
+## Database (/db_info.js 파일 수정)
+```bash
+ local: {
+      host: 'host',
+      port: 'port',
+      user: 'user',
+      password: 'password',
+      database: 'database'
+ }
+```
+
 ## _버그 제출 및 기타 이슈 제안_
 
 이 프로젝트와 관련하여 이슈는 [상단의 이슈 탭](https://github.com/ivsteam/HamoniaMediaWeaver/issues)을 이용해 주세요.
