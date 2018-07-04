@@ -1,5 +1,5 @@
 
-* [Multi user Video communication](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/User-guide#Multi)
+* [Multi user Video communication](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/User-guide#multi-user-video-communication)
 * Multi user Chat
 * White board
 
