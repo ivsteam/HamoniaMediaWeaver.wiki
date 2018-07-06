@@ -18,19 +18,33 @@
 ```bash
  - git clone https://github.com/ivsteam/HamoniaMediaWeaver.git
  - cd HamoniaMediaWeaver-master
- - npm install 
- - node server.js
+ - sudo npm install 
+ - sudo node server.js
  - https://localhost
 ```
-## Database (/db_info.js 파일 수정)
+## WebRTC Stream Resolution
 ```bash
- local: {
-      host: 'host',
-      port: 'port',
-      user: 'user',
-      password: 'password',
-      database: 'database'
- }
+Video Stream Resolution Setting
+ 		mandatory: {
+			maxWidth: 1920,
+			maxHeight: 1080,
+			minWidth: 1280,
+			minHeight: 720,
+			minAspectRatio: 1.77,
+			minFrameRate: 30,
+			maxFrameRate: 64
+		 }
+  
+Audio Stream Resolution Setting  
+ 		mandatory: {
+ 		echoCancellation: true,
+ 		googEchoCancellation: true,
+ 		googAutoGainControl: true,
+ 		googAutoGainControl2: true,
+ 		googNoiseSuppression: true,
+ 		googHighpassFilter: true,
+ 		googTypingNoiseDetection: false,
+ 		}
 ```
 
 ## _버그 제출 및 기타 이슈 제안_
