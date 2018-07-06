@@ -1,6 +1,3 @@
-
-***
-
 ## _Hamonia Media Weaver?_
 
 ![hamonia](https://github.com/ivsteam/HamoniaMediaWeaver/blob/master/hamonia-media-weaver.png)
