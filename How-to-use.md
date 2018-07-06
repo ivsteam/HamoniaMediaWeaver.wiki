@@ -1,7 +1,7 @@
 ## Contents
 * [사용방법](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/How-to-use#사용방법)
 * [프로그램 실행방법](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/How-to-use#프로그램-실행방법)
-* [database db infojs 파일 수정](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/How-to-use#database-db_infojs-파일-수정)
+* [WebRTC Stream Resolution](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/How-to-use#webrtc-stream-resolution)
 * [버그 제출 및 기타 이슈 제안](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/How-to-use#버그-제출-및-기타-이슈-제안)
 * [참여하기](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/How-to-use#참여하기)
 * [릴리즈 관리](https://github.com/ivsteam/HamoniaMediaWeaver/wiki/How-to-use#릴리즈-관리)
@@ -22,7 +22,7 @@
  - sudo node server.js
  - https://localhost
 ```
-## WebRTC Stream Resolution
+## _WebRTC Stream Resolution_
 ```bash
 Video Stream Resolution Setting
  		mandatory: {
